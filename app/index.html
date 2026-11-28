@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSift — Black Friday deals, checked twice</title>
+<meta name="description" content="37 real Black Friday and Cyber Monday deals, each checked at its store on 28 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">DealSift<span class="brand-dot">.</span></a>
+    <p class="tagline">Black Friday deals, checked twice. Every price read at its store — and a straight answer on whether it is really a deal.</p>
+    <p class="checked-line" id="checked-line"></p>
+  </div>
+</header>
+
+<main id="home-view">
+  <section class="hero" aria-label="Best deals on the board">
+    <h2>Best of the board</h2>
+    <p class="hero-sub">The three deepest honest cuts, by discount. Not the biggest sticker — the biggest real saving.</p>
+    <div class="top-deals" id="top-deals"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <div class="controls-row">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “airpods”, “TV”, “Dyson”…" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="category"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="all">Any verdict</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong deals only</option>
+          <option value="routine">Routine cuts only</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="pct">Biggest discount</option>
+          <option value="saved">Biggest saving ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="grid" id="deal-grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match that. Loosen a filter or clear the search.</p>
+
+  <section class="method" aria-label="How prices were checked">
+    <h2>How a deal gets on this board</h2>
+    <ol>
+      <li><strong>Read, not guessed.</strong> Every price was read on 28 November 2026 in a deals source that names the store, or on the store's own release page. The source is printed on each deal.</li>
+      <li><strong>Discounts are computed.</strong> The % off comes from the sale price and the usual price — never typed in — so the numbers always add up.</li>
+      <li><strong>Verdict, honestly.</strong> <span class="pill pill-new-low">New low</span> means the lowest price ever recorded for it. <span class="pill pill-strong">Strong deal</span> means a real cut on a current model. <span class="pill pill-routine">Routine cut</span> means a small cut, or a better price somewhere else — and the evidence says so.</li>
+      <li><strong>Links go to the store.</strong> Each “View at store” link opens the store's own search for that exact product.</li>
+    </ol>
+    <p class="fineprint">Prices move fast on Black Friday weekend — a deal can sell out or change before you click. The check time on each deal is when its price was read. DealSift takes no payment from any store.</p>
+  </section>
+</main>
+
+<main id="detail-view" hidden></main>
+
+<footer class="foot">
+  <p>DealSift — an independent deal finder. Black Friday 2026: Nov 27. Cyber Monday: Nov 30.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
